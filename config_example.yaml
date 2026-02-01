@@ -1,0 +1,17 @@
+# 配置示例：可按需要调整 CSS 选择器或最大抓取量
+selectors:
+  # 列表页上用于选取条目的链接选择器（支持 CSS 选择器）
+  list_selector: 'a[href*="/gonglue/"], a[href*="/route/"], a[href*="/travel/"]'
+  # 列表中链接使用的属性（通常是 href）
+  link_attr: href
+  # 单页面标题选择器（优先使用），可留空以回退到 og:title
+  title_selector: 'h1'
+  # 单页面正文选择器（可根据页面结构调整）
+  content_selector: 'div.article, div.entry, div.content, div.article-content'
+
+# 最大从列表页提取的详情页数量
+max_items: 100
+# 每个请求的最小间隔（秒），用于限速
+delay_seconds: 1.5
+# 超时时间（秒）
+timeout: 15
